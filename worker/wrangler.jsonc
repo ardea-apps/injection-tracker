@@ -1,0 +1,26 @@
+{
+  "name": "injection-tracker",
+  "main": "index.mjs",
+  "compatibility_date": "2025-10-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "injection-tracker-db",
+      "database_id": "9c0f5aa0-f86f-4a99-9e31-d775b9a50ffa"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  },
+  "observability": {
+    "enabled": true
+  },
+  "compatibility_flags": [
+    "fetch_redirect_error"
+  ],
+  "preview_urls": false
+}
