@@ -1,3 +1,0 @@
-CREATE TABLE IF NOT EXISTS devices (id TEXT PRIMARY KEY, token_hash TEXT NOT NULL, subscription TEXT NOT NULL, active INTEGER NOT NULL DEFAULT 1, updated INTEGER NOT NULL, last_result TEXT NOT NULL DEFAULT 'none', last_result_at INTEGER);
-CREATE TABLE IF NOT EXISTS reminders (device_id TEXT NOT NULL REFERENCES devices(id) ON DELETE CASCADE, id TEXT NOT NULL, config TEXT NOT NULL, next_at INTEGER NOT NULL, shot_at INTEGER NOT NULL, lease INTEGER NOT NULL DEFAULT 0, retry_at INTEGER NOT NULL DEFAULT 0, attempts INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(device_id,id));
-CREATE INDEX IF NOT EXISTS reminders_due ON reminders(next_at,retry_at,lease);
