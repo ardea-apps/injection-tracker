@@ -1,6 +1,6 @@
 # Injection Tracker
 
-A simple mobile web application for managing recurring medication injections.
+Injection Tracker is a mobile web application (installable on the iPhone Home Screen) for managing recurring medication injections, with local records, injection-site tracking, automatic time-zone handling and Web Push reminders delivered by a Cloudflare Worker.
 
 ## Features
 
