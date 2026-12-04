@@ -5,6 +5,8 @@ A simple mobile web application for managing recurring medication injections.
 ## Features
 
 - Configurable injection schedules
+- Automatic device time-zone detection with daylight-saving adjustment
+- Travel time-zone change confirmation per medication
 - Adjustable push notification reminders
 - Repeating reminders until acknowledged
 - Injection site tracking
@@ -19,7 +21,7 @@ https://apps.garcez.net/injection-tracker/
 
 ## Current version
 
-Version 1.1 — December 2026
+Version 1.1.1 — December 2026
 
 ## Privacy
 
