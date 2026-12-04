@@ -21,7 +21,7 @@ https://apps.garcez.net/injection-tracker/
 
 ## Current version
 
-Version 1.1.1 — December 2026
+Version 1.1.2 — December 2026
 
 ## Privacy
 
